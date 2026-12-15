@@ -6,10 +6,10 @@ Sprawdzamy, od czego zależy ocena czekolady typu bean-to-bar: zawartości kakao
 
 ## Zespół
 
-| Osoba | Nr indeksu |
-|---|---|
-| Aleksandra Jakóbiak | 192707 |
-| Dominik Bartosiak | 195483 |
+| Osoba | Nr indeksu | GitHub |
+|---|---|---|
+| Aleksandra Jakóbiak | 192707 | [s192707](https://github.com/s192707) |
+| Dominik Bartosiak | 195483 | [Dominocoder67](https://github.com/Dominocoder67) |
 
 ## Dane
 
