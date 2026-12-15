@@ -6,11 +6,10 @@ Sprawdzamy, od czego zależy ocena czekolady typu bean-to-bar: zawartości kakao
 
 ## Zespół
 
-| Osoba | GitHub | Zakres pracy |
-|---|---|---|
-| Aleksandra Jakóbiak | s192707 | szkielet projektu, czyszczenie danych |
-| _(imię i nazwisko)_ | _(login)_ | _(np. analiza opisowa)_ |
-| _(imię i nazwisko)_ | _(login)_ | _(np. wizualizacje)_ |
+| Osoba | Nr indeksu |
+|---|---|
+| Aleksandra Jakóbiak | 192707 |
+| Dominik Bartosiak | 195483 |
 
 ## Dane
 
@@ -20,8 +19,8 @@ Sprawdzamy, od czego zależy ocena czekolady typu bean-to-bar: zawartości kakao
 
 ```
 ├── data/
-│   ├── raw/chocolate.csv              # dane surowe (nie edytujemy ręcznie)
-│   └── processed/czekolady_czyste.csv # dane po czyszczeniu (tworzy notebook)
+│   ├── raw/chocolate.csv              # dane surowe
+│   └── processed/czekolady_czyste.csv # dane po czyszczeniu, tworzone przez notebook
 ├── notebooks/
 │   └── analiza_czekolady.ipynb        # główny notebook projektu
 ├── requirements.txt
@@ -31,32 +30,19 @@ Sprawdzamy, od czego zależy ocena czekolady typu bean-to-bar: zawartości kakao
 ## Jak uruchomić
 
 ```bash
-git clone <adres-repozytorium>
-cd <nazwa-repozytorium>
+git clone https://github.com/s192707/analiza-czekolady.git
+cd analiza-czekolady
 python -m venv .venv
 # Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Potem otwórz `notebooks/analiza_czekolady.ipynb` w VS Code, wybierz jądro z `.venv` i uruchom wszystkie komórki (**Run All**). Notebook sam znajduje folder `data/`, niezależnie od tego, czy uruchamiasz go z głównego folderu, czy z `notebooks/`.
+Następnie należy otworzyć `notebooks/analiza_czekolady.ipynb` w VS Code, wybrać jądro z `.venv` i uruchomić wszystkie komórki (**Run All**). Notebook sam odnajduje folder `data/`, niezależnie od tego, czy jest uruchamiany z głównego folderu, czy z `notebooks/`.
 
 ## Zasady pracy w zespole
 
-1. Nie pracujemy bezpośrednio na `main`. Każda osoba tworzy własną gałąź:
-   `git checkout -b nazwisko-zakres` (np. `kowalski-wizualizacje`).
-2. Małe, częste commity z opisem po polsku, np. `Dodaj wykres ocen w czasie`.
-3. Zmiany wysyłamy przez `git push` i **Pull Request** na GitHubie. Druga osoba przegląda i scala.
-4. **Nie kasujemy** gałęzi z historią, repozytorium ani commitów (`--force`) - za to jest 0 pkt za pracę zespołową.
-5. Przed pracą zawsze `git pull`, żeby mieć aktualną wersję.
-
-## Kryteria oceny (15 pkt, zaliczenie od 10 pkt)
-
-| Kryterium | Pkt | Gdzie w notebooku |
-|---|---|---|
-| Praca zespołowa | 0-3 | historia commitów, gałęzie, Pull Requesty |
-| Estetyka, dokument Markdown, komentarze, wnioski | 0-3 | cały notebook, sekcja 6 |
-| Porządkowanie i czyszczenie danych | 0-3 | sekcja 3 |
-| Wizualizacja danych | 0-3 | sekcja 5 |
-| Analiza opisowa | 0-3 | sekcja 4 |
-
-Termin oddania: **27.01.2027, 23:59** (link do repozytorium w eNauczaniu).
+1. Nie pracujemy bezpośrednio na `main`, każda osoba tworzy własną gałąź.
+2. Robimy małe, częste commity z opisem po polsku.
+3. Zmiany wysyłamy przez Pull Request, druga osoba przegląda je i scala.
+4. Nie usuwamy gałęzi, repozytorium ani historii commitów.
+5. Przed rozpoczęciem pracy pobieramy aktualną wersję (`git pull`).
